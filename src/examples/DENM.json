@@ -1,0 +1,164 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageId": 1,
+    "stationId": 123456
+  },
+  "denm": {
+    "management": {
+      "actionID": {
+        "originatingStationId": 123456,
+        "sequenceNumber": 1
+      },
+      "detectionTime": 1000,
+      "referenceTime": 1000,
+      "termination": "isCancellation",
+      "eventPosition": {
+        "latitude": 557500000,
+        "longitude": 376100000,
+        "positionConfidenceEllipse": {
+          "semiMajorConfidence": 1,
+          "semiMinorConfidence": 1,
+          "semiMajorOrientation": 0
+        },
+        "altitude": {
+          "altitudeValue": 1500,
+          "altitudeConfidence": "unavailable"
+        }
+      },
+      "relevanceDistance": "lessThan1000m",
+      "relevanceTrafficDirection": "allTrafficDirections",
+      "validityDuration": 600,
+      "transmissionInterval": 100,
+      "stationType": 5
+    },
+    "situation": {
+      "informationQuality": 7,
+      "eventType": {
+        "causeCode": 1,
+        "subCauseCode": 0
+      },
+      "linkedCause": {
+        "causeCode": 2,
+        "subCauseCode": 0
+      },
+      "eventHistory": [
+        {
+          "eventPosition": {
+            "deltaLatitude": 0,
+            "deltaLongitude": 0,
+            "deltaAltitude": 0
+          },
+          "eventDeltaTime": 1,
+          "informationQuality": 7
+        }
+      ]
+    },
+    "location": {
+      "eventSpeed": {
+        "speedValue": 0,
+        "speedConfidence": 127
+      },
+      "eventPositionHeading": {
+        "headingValue": 0,
+        "headingConfidence": 127
+      },
+      "traces": [
+        [
+          {
+            "pathPosition": {
+              "deltaLatitude": 0,
+              "deltaLongitude": 0,
+              "deltaAltitude": 0
+            },
+            "pathDeltaTime": 1
+          }
+        ]
+      ],
+      "roadType": "urban-NoStructuralSeparationToOppositeLanes"
+    },
+    "alacarte": {
+      "lanePosition": 1,
+      "impactReduction": {
+        "heightLonCarrLeft": 1,
+        "heightLonCarrRight": 1,
+        "posLonCarrLeft": 1,
+        "posLonCarrRight": 1,
+        "positionOfPillars": [
+          1
+        ],
+        "posCentMass": 1,
+        "wheelBaseVehicle": 1,
+        "turningRadius": 1,
+        "posFrontAx": 1,
+        "positionOfOccupants": "00000000000000000000",
+        "vehicleMass": 1,
+        "requestResponseIndication": "request"
+      },
+      "externalTemperature": 20,
+      "roadWorks": {
+        "lightBarSirenInUse": "00",
+        "closedLanes": {
+          "innerhardShoulderStatus": "availableForStopping",
+          "outerhardShoulderStatus": "closed"
+        },
+        "restriction": [
+          5
+        ],
+        "speedLimit": 30,
+        "incidentIndication": {
+          "causeCode": 3,
+          "subCauseCode": 1
+        },
+        "recommendedPath": [
+          {
+            "latitude": 557500000,
+            "longitude": 376100000,
+            "positionConfidenceEllipse": {
+              "semiMajorConfidence": 1,
+              "semiMinorConfidence": 1,
+              "semiMajorOrientation": 0
+            },
+            "altitude": {
+              "altitudeValue": 1500,
+              "altitudeConfidence": "unavailable"
+            }
+          }
+        ],
+        "startingPointSpeedLimit": {
+          "deltaLatitude": 0,
+          "deltaLongitude": 0,
+          "deltaAltitude": 0
+        },
+        "trafficFlowRule": "noPassing",
+        "referenceDenms": [
+          {
+            "originatingStationId": 123456,
+            "sequenceNumber": 2
+          }
+        ]
+      },
+      "positioningSolution": "sGNSS",
+      "stationaryVehicle": {
+        "stationarySince": "equalOrGreater15Minutes",
+        "stationaryCause": {
+          "causeCode": 94,
+          "subCauseCode": 1
+        },
+        "carryingDangerousGoods": {
+          "dangerousGoodsType": "explosives1",
+          "unNumber": 1203,
+          "elevatedTemperature": false,
+          "tunnelsRestricted": false,
+          "limitedQuantity": false
+        },
+        "numberOfOccupants": 1,
+        "vehicleIdentification": {
+          "wMInumber": "ABC",
+          "vDS": "123456"
+        },
+        "energyStorageType": "00"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+AuditModule DEFINITIONS AUTOMATIC TAGS ::=
+BEGIN
+
+Meta ::= SEQUENCE {
+    source UTF8String,
+    priority INTEGER
+}
+
+AuditEvent ::= SEQUENCE {
+    meta Meta,
+    code INTEGER,
+    success BOOLEAN,
+    note UTF8String OPTIONAL
+}
+
+END

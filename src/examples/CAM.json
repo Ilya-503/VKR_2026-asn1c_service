@@ -1,0 +1,106 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageId": 2,
+    "stationId": 123456
+  },
+  "cam": {
+    "generationDeltaTime": 100,
+    "camParameters": {
+      "basicContainer": {
+        "stationType": 5,
+        "referencePosition": {
+          "latitude": 557500000,
+          "longitude": 376100000,
+          "positionConfidenceEllipse": {
+            "semiMajorConfidence": 1,
+            "semiMinorConfidence": 1,
+            "semiMajorOrientation": 0
+          },
+          "altitude": {
+            "altitudeValue": 1500,
+            "altitudeConfidence": "unavailable"
+          }
+        }
+      },
+      "highFrequencyContainer": {
+        "basicVehicleContainerHighFrequency": {
+          "heading": {
+            "headingValue": 0,
+            "headingConfidence": 127
+          },
+          "speed": {
+            "speedValue": 0,
+            "speedConfidence": 127
+          },
+          "driveDirection": "forward",
+          "vehicleLength": {
+            "vehicleLengthValue": 50,
+            "vehicleLengthConfidenceIndication": "unavailable"
+          },
+          "vehicleWidth": 20,
+          "longitudinalAcceleration": {
+            "longitudinalAccelerationValue": 161,
+            "longitudinalAccelerationConfidence": 102
+          },
+          "curvature": {
+            "curvatureValue": 0,
+            "curvatureConfidence": "unavailable"
+          },
+          "curvatureCalculationMode": "unavailable",
+          "yawRate": {
+            "yawRateValue": 0,
+            "yawRateConfidence": "unavailable"
+          },
+          "accelerationControl": "00",
+          "lanePosition": 1,
+          "steeringWheelAngle": {
+            "steeringWheelAngleValue": 0,
+            "steeringWheelAngleConfidence": 127
+          },
+          "lateralAcceleration": {
+            "lateralAccelerationValue": 161,
+            "lateralAccelerationConfidence": 102
+          },
+          "verticalAcceleration": {
+            "verticalAccelerationValue": 161,
+            "verticalAccelerationConfidence": 102
+          },
+          "performanceClass": 1,
+          "cenDsrcTollingZone": {
+            "protectedZoneLatitude": 557500000,
+            "protectedZoneLongitude": 376100000,
+            "cenDsrcTollingZoneId": 1
+          }
+        }
+      },
+      "lowFrequencyContainer": {
+        "basicVehicleContainerLowFrequency": {
+          "vehicleRole": "default",
+          "exteriorLights": "00000000",
+          "pathHistory": [
+            {
+              "pathPosition": {
+                "deltaLatitude": 0,
+                "deltaLongitude": 0,
+                "deltaAltitude": 0
+              },
+              "pathDeltaTime": 1
+            }
+          ]
+        }
+      },
+      "specialVehicleContainer": {
+        "safetyCarContainer": {
+          "lightBarSirenInUse": "00",
+          "incidentIndication": {
+            "causeCode": 1,
+            "subCauseCode": 0
+          },
+          "trafficRule": "noPassing",
+          "speedLimit": 30
+        }
+      }
+    }
+  }
+}

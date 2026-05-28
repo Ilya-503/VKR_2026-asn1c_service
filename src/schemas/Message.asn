@@ -1,0 +1,21 @@
+MyModule DEFINITIONS AUTOMATIC TAGS ::=
+BEGIN
+
+Header ::= SEQUENCE {
+    id INTEGER,
+    version INTEGER
+}
+
+
+Message ::= SEQUENCE {
+    header Header,
+    body   Body
+}
+
+Body ::= SEQUENCE {
+    text UTF8String
+}
+
+
+
+END
